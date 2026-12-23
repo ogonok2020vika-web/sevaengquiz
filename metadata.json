@@ -1,0 +1,6 @@
+{
+  "name": "Pink 12 Vocab Quiz",
+  "description": "Bidirectional English and Russian vocabulary quiz, typing practice, and flashcards for the 12 pink-highlighted words from your textbook page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
